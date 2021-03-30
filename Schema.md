@@ -20,7 +20,7 @@
 * Index on `session_token, unique: true`
 
 
-**`boards:`**
+## **`boards:`**
 
 | Column Name  | Data Type | Details                        |
 |--------------|-----------|--------------------------------|
@@ -36,7 +36,7 @@
 * `has_many` association `pin-board`
 * `has_many through pin-board` assocation `pins`
 
-**`pin:`**
+## **`pin:`**
 
 | Column Name   | Data Type | Details                        |
 |---------------|-----------|--------------------------------|
@@ -51,7 +51,7 @@
 * `has_many through pin-board` association `board`
 
 
-**`pin-board:`**
+## **`pin-board:`**
 
 | Column Name  | Data Type | Details                        |
 |--------------|-----------|--------------------------------|
