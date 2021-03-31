@@ -42,7 +42,8 @@
 |---------------|-----------|--------------------------------|
 | `id`          | integer   | not null, indexed, primary key |
 | `uploader_id` | integer   | not null, indexed, foreign key |
-| `title`       | string    | not null, indexed              |
+| `title`       | integer   | not null, indexed              |
+| `image_url`   | string    | not null                       |
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
 
