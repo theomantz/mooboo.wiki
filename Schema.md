@@ -48,6 +48,7 @@
 | `updated_at`  | datetime  | not null                       |
 
 * Index on `uploader_id`
+* Index on `title`
 * `has_many` association `pin-board`
 * `has_many through pin-board` association `board`
 
