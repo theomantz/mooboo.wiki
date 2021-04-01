@@ -1,1 +1,21 @@
-<-- Frontend Routes Here -->
+* `/`
+  * `Splash`
+* `/login`
+  * `SessionForm`
+* `/signup`
+  * `SessionForm`
+* `/home`
+  * `PinsIndex`
+    * `PinsIndexItem`
+* `/:username/_saved`
+  * `ProfileComponent`
+  * `BoardIndex`
+    * `BoardIndexItem`
+  * `BoardForm`
+* `/pin-builder`
+  * `PinForm`
+* `/:username/:board.name`
+  * `BoardShow`
+  * `PinDetailItem`
+  * `EditPinForm`
+  * `EditBoardForm`
