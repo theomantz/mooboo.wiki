@@ -7,14 +7,14 @@
 * `/home`
   * `PinsIndex`
     * `PinsIndexItem`
-* `/:username/_saved`
+* `/users/:userName/_saved`
   * `ProfileComponent`
   * `BoardIndex`
     * `BoardIndexItem`
   * `BoardForm`
 * `/pin-builder`
   * `PinForm`
-* `/:username/:board.name`
+* `/users/:userName/:boardId`
   * `BoardShow`
   * `PinDetailItem`
   * `EditPinForm`
