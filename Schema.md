@@ -38,14 +38,14 @@
 
 ## **`pin`**
 
-| Column Name              | Data Type | Details                        |
-|--------------------------|-----------|--------------------------------|
-| `id`                     | integer   | not null, indexed, primary key |
-| `uploader_id`            | integer   | not null, indexed, foreign key |
-| `title`                  | integer   | not null, indexed              |
-| `image_url/image_file`   | string    | not null                       |
-| `created_at`             | datetime  | not null                       |
-| `updated_at`             | datetime  | not null                       |
+| Column Name                  | Data Type | Details                        |
+|------------------------------|-----------|--------------------------------|
+| `id`                         | integer   | not null, indexed, primary key |
+| `uploader_id`                | integer   | not null, indexed, foreign key |
+| `title`                      | integer   | not null, indexed              |
+| `image_url/image_file_url`   | string   | not null                       |
+| `created_at`                 | datetime  | not null                       |
+| `updated_at`                 | datetime  | not null                       |
 
 * Index on `uploader_id`
 * `uploader_id` references `users`
