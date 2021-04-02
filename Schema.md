@@ -48,6 +48,7 @@
 | `updated_at`  | datetime  | not null                       |
 
 * Index on `uploader_id`
+* `uploader_id` references `users`
 * Index on `title`
 * `has_many` association `pin-board`
 * `has_many through pin-board` association `board`
@@ -64,6 +65,8 @@
 | `updated_at` | datetime  | not null                       |
 
 * Index on `pin_id, unique: true`
+* `pin_id` references `pins`
 * Index on `board_id, unique: true`
+* `board_id` references `board`
 * `belongs_to` association `board`
 * `belongs_to` association `pin`
