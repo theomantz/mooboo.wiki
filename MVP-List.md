@@ -24,10 +24,10 @@ mooboo, a full stack pinterest clone, is a social media application which allows
 * Users can follow categories
 
 
-**5. Discover Feed (1 Day)**
+**6. Discover Feed (1 Day)**
 * Users will be served images that are not in their pins but are adjacent to their categories
 
-**6. Production README (1/2 Day)**
+**7. Production README (1/2 Day)**
 
 **Bonus Features**
 * Dark Mode
