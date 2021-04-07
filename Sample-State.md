@@ -86,6 +86,6 @@
       "You already have a board like this. Let's try a different name."
     ]
   },
-  "session": { "currentUserId": 27 }
+  "session": { "id": 27 }
 }
 ```
