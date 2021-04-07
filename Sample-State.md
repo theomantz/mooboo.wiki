@@ -75,7 +75,7 @@
     "document": {
       "height": 550px,
       "columns": 5,
-    }
+    },
     "loading": [true, false],
     "modal": [true, false],
     "nightMode": [true, false]
