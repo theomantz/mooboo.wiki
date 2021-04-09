@@ -1,8 +1,8 @@
 Welcome to the mooboo wiki!
 
-[mooboo](mooboo.io) is a full stack Pinterest clone with a Ruby on Rails backend framework and React-Redux on the frontend.
+[mooboo](http://mooboo.io/#/) is a full stack Pinterest clone with a Ruby on Rails backend framework and React-Redux on the frontend.
 
-WIP Page: [mooboo](mooboo.io)
+WIP Page: [mooboo](http://mooboo.io/#/)
 
 # mooboo design documents
 
