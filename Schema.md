@@ -36,7 +36,7 @@
 * `has_many` association `pin-board`
 * `has_many through pin-board` assocation `pins`
 
-## **`pin`**
+## **`pins`**
 
 | Column Name                  | Data Type | Details                        |
 |------------------------------|-----------|--------------------------------|
